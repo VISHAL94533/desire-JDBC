@@ -21,10 +21,11 @@ public class Main {
 		//DriverManager.getConnection("jdbc:mysql://localhost:3306/student_database","root","VISHAL0981").createStatement().executeUpdate("select name from student ORDER BY salary desc");
 
 		//order nahi chal raha hai
-		DriverManager.getConnection("jdbc:mysql://localhost:3306/student_database","root","VISHAL0981").createStatement().executeUpdate("delete from student where id=3");
+		DriverManager.getConnection("jdbc:mysql://localhost:3306/student_database","root","VISHAL0981").createStatement().executeUpdate("update student set name='rajanish' where id =6;");
 
 		System.out.println("Congress");
 			System.out.println("Congress");
+			System.out.println("Done");
 
 		
 		
